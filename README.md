@@ -31,6 +31,7 @@ My focus areas:
 **Frameworks & Libraries**
 ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white)
 ![Nuxt.js](https://img.shields.io/badge/-Nuxt.js-00DC82?style=flat&logo=nuxt.js&logoColor=white)
+![Pinia](https://img.shields.io/badge/-Pinia-FFD859?style=flat&logo=pinia&logoColor=black)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat&logo=redux&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
@@ -50,12 +51,25 @@ My focus areas:
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
 ![pnpm](https://img.shields.io/badge/-pnpm-F69220?style=flat&logo=pnpm&logoColor=white)
 
+**DevOps & Tools**
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/-GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/-GitLab%20CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
+**Other**
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Feature-Sliced Design](https://img.shields.io/badge/-Feature--Sliced%20Design-2A5FA8?style=flat&logoColor=white)
+![AI-Assisted Development](https://img.shields.io/badge/-AI--Assisted%20Development-8B5CF6?style=flat&logoColor=white)
+
 ---
 
 ### Currently
 
 🚀 Building and maintaining production frontend at One2Work
+
 🎯 Looking for **Middle / Senior Frontend Engineer** roles at product-driven companies in the EU
+
 🌱 Going deeper into AI-augmented development workflows and frontend architecture
 
 ---
