@@ -9,14 +9,14 @@
 
 ### About
 
-I build complex frontend systems with **TypeScript**, **Vue.js**, and **Nuxt.js** — from architecture and design to production deployment. Most recently as a Middle Frontend Developer at **One2Work**, where I lead frontend for our tipping service, mentor 2 developers, and maintain the company's UI Kit library.
+I build complex frontend systems with **TypeScript**, **Vue.js**, and **Nuxt.js** - from architecture and design to production deployment. Most recently as a Middle Frontend Developer at **One2Work**, where I own the company's UI Kit, mentor 2 developers, and act as interim Team Lead for the frontend team.
 
 My focus areas:
 
-- **Design systems & UI Kits** — building component libraries that scale across products
-- **Automated testing** — Vitest, Playwright, and the engineering culture around them
-- **Frontend architecture** — Feature-Sliced Design, modular codebases that grow gracefully
-- **AI-augmented development** — structured plan → implement → review workflows with Claude Code
+- **Design systems & UI Kits** - building component libraries that scale across products
+- **Automated testing** - Vitest, Playwright, and the engineering culture around them
+- **Frontend architecture** - Module Federation, Feature-Sliced Design, modular codebases that grow gracefully
+- **AI-augmented development** - structured plan to implement to review workflows with Claude Code
 
 ---
 
